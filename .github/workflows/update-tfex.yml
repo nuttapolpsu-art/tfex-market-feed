@@ -1,0 +1,54 @@
+name: Update TFEX data
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 10:00–16:30 and 17:00 Asia/Bangkok, every day (UTC+7).
+    - cron: '0,30 3-9 * * *'
+    - cron: '0 10 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tfex-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Read and validate TFEX public pages
+        run: npm run update
+      - name: Commit validated snapshots
+        run: |
+          if git diff --quiet -- public; then
+            echo 'No newer TFEX data to publish.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/tfex-block-trade-latest.json public/tfex-open-interest-latest.json public/tfex-feed-status.json
+          git commit -m 'Update validated TFEX snapshot'
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

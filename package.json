@@ -1,0 +1,11 @@
+{
+  "name": "tfex-scheduled-feed",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update-tfex.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}
