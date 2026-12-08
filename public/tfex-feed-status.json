@@ -1,9 +1,9 @@
 {
-  "blockTradeDataAt": "2026-12-08T13:40:28+07:00",
-  "openInterestStockDataAt": "2026-12-08T12:56:11+07:00",
-  "openInterestCurrencyDataAt": "2026-12-08T12:48:11+07:00",
-  "fetchedAt": "2026-12-08T06:56:18.392Z",
-  "stockSymbols": 51,
-  "singleStockVolume": 45690,
+  "blockTradeDataAt": "2026-12-08T16:26:16+07:00",
+  "openInterestStockDataAt": "2026-12-08T16:05:31+07:00",
+  "openInterestCurrencyDataAt": "2026-12-08T16:05:46+07:00",
+  "fetchedAt": "2026-12-08T09:42:29.491Z",
+  "stockSymbols": 66,
+  "singleStockVolume": 74690,
   "totalSingleStockOpenInterest": 1579979
 }
