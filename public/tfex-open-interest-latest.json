@@ -1,7 +1,7 @@
 {
   "asOf": "8 ธ.ค. 2569",
-  "singleStockTime": "11:35:39",
-  "currencyTime": "11:03:08",
+  "singleStockTime": "12:56:11",
+  "currencyTime": "12:48:11",
   "sourceSingleStock": "https://www.tfex.co.th/th/market-data/daily-market-quotation/trading-quotation-by-series?instrumentType=TXS_F&instrumentClass=all&contractMonth=all&series=all&tradeDateType=C",
   "sourceCurrency": "https://www.tfex.co.th/th/market-data/daily-market-quotation/trading-quotation-by-series?instrumentType=TXC_F&instrumentClass=all&contractMonth=all&series=all&tradeDateType=C",
   "totalSingleStock": 1579979,
