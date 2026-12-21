@@ -1,16 +1,16 @@
 {
   "asOf": "21 ธ.ค. 2569",
-  "time": "11:32:46",
+  "time": "12:34:03",
   "delayedMinutes": 15,
   "source": "https://www.tfex.co.th/th/market-data/daily-market-quotation/block-trade",
   "summary": {
-    "singleStockVolume": 32748,
+    "singleStockVolume": 39775,
     "currencyVolume": 0
   },
   "rows": [
     [
       "ADVANC",
-      120
+      222
     ],
     [
       "AMATA",
@@ -41,16 +41,24 @@
       600
     ],
     [
+      "BEM",
+      1500
+    ],
+    [
       "BGRIM",
-      600
+      700
     ],
     [
       "BH",
       60
     ],
     [
+      "BJC",
+      100
+    ],
+    [
       "CBG",
-      40
+      80
     ],
     [
       "COM7",
@@ -97,16 +105,20 @@
       300
     ],
     [
+      "HMPRO",
+      500
+    ],
+    [
       "ICHI",
       100
     ],
     [
       "IRPC",
-      500
+      1500
     ],
     [
       "IVL",
-      100
+      300
     ],
     [
       "KBANK",
@@ -114,11 +126,11 @@
     ],
     [
       "KCE",
-      900
+      1000
     ],
     [
       "KKP",
-      120
+      165
     ],
     [
       "KTB",
@@ -130,15 +142,23 @@
     ],
     [
       "MTC",
-      600
+      800
     ],
     [
       "OR",
-      600
+      800
     ],
     [
       "OSP",
       200
+    ],
+    [
+      "PTT",
+      800
+    ],
+    [
+      "PTTEP",
+      20
     ],
     [
       "PTTGC",
@@ -150,7 +170,7 @@
     ],
     [
       "SCB",
-      40
+      60
     ],
     [
       "STA",
@@ -162,15 +182,15 @@
     ],
     [
       "TCAP",
-      100
+      200
     ],
     [
       "TRUE",
-      600
+      2100
     ],
     [
       "TTB",
-      2000
+      2500
     ],
     [
       "VGI",
